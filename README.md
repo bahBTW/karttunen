@@ -1,6 +1,6 @@
 # An Elementary Proof and Lean 4 Formalization of Karttunen's Divisor-Sum Conjectures
 
-**Author:** José Antônio Costa Pedron (Blumenau, SC, Brazil)
+**Author:** José Antônio Costa Pedron (Blumenau, SC, Brazil) · ORCID: [0009-0004-6643-2428](https://orcid.org/0009-0004-6643-2428) · `joseantoniocostapedron@gmail.com`
 
 - **Paper (PDF):** [paper/karttunen_oeis_a401714.pdf](paper/karttunen_oeis_a401714.pdf)
 - **LaTeX Source:** [paper/karttunen_oeis_a401714.tex](paper/karttunen_oeis_a401714.tex)
@@ -62,7 +62,7 @@ This threshold is sharp: at $q(n) = 13$, $n = 12 \cdot 2310 = 27720 = 2^3 \cdot 
 ├── README.md
 ├── paper/
 │   ├── karttunen_oeis_a401714.tex      # amsart manuscript
-│   └── karttunen_oeis_a401714.pdf      # compiled 12-page PDF
+│   └── karttunen_oeis_a401714.pdf      # compiled 13-page PDF
 └── lean_proof/
     ├── lean-toolchain                  # leanprover/lean4:v4.37.0-rc1
     ├── lakefile.toml
@@ -124,3 +124,9 @@ cd paper
 pdflatex karttunen_oeis_a401714.tex
 pdflatex karttunen_oeis_a401714.tex
 ```
+
+---
+
+## AI Assistance Disclosure
+
+During the preparation of this project, AI-based assistance (the Gemini/Antigravity language-model assistant) was used to support mathematical exploration, proof-strategy development, formalization in Lean 4 and Mathlib, and LaTeX/manuscript editing, based on prompts, drafts, and verification criteria supplied by the author. The author independently verified every proof, calculation, and Lean 4 formalization artifact and assumes sole responsibility for the scientific content and accuracy of this work.

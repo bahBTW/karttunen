@@ -40,6 +40,8 @@
 
 \author{José Antônio Costa Pedron}
 \address{Blumenau, SC, Brazil}
+\email{joseantoniocostapedron@gmail.com}
+\urladdr{https://orcid.org/0009-0004-6643-2428}
 \date{\today}
 
 \subjclass[2020]{Primary 11A25; Secondary 11N37, 68V20}
@@ -392,7 +394,43 @@ For $j = 1$, $m = r^a$ is a prime power ($a \ge 1$) with $r^a < q(n) = p_{k+1}$,
   \qquad
   \frac{\sigmasf(n_0)}{n_0} = \frac{P_k}{r^a}.
 \]
-Note that $k \ge 1$ because $m \ge 2$. When $q(n) \ge 17$ ($k \ge 6$), Table~\ref{tab:Pk-bounds} gives $P_k > 3 = 2P_1$, so by Lemma~\ref{lem:Pk-Pj}, $\sigmastar(n_0)/n_0 > P_k / P_1 > 2$. When $q(n) \le 13$ ($1 \le k \le 5$), the bound $m < 13$ restricts $m$ to $\{2, 3, 4, 5, 7, 8, 9, 11\}$. Explicit evaluation across the $23$ pairs $(k, m)$ with $1 \le k \le 5$ and $m < p_{k+1}$ shows that $\sigmastar(n_0)/n_0 + \sigmasf(n_0)/n_0 \ge 2$ in every case, with equality if and only if $(k, m) = (1, 2)$ (i.e., $n_0 = 2 \cdot 2 = 4$) or $(k, m) = (2, 4)$ (i.e., $n_0 = 4 \cdot 6 = 24$).
+Note that $k \ge 1$ because $m \ge 2$. When $q(n) \ge 17$ ($k \ge 6$), Table~\ref{tab:Pk-bounds} gives $P_k > 3 = 2P_1$, so by Lemma~\ref{lem:Pk-Pj}, $\sigmastar(n_0)/n_0 > P_k / P_1 > 2$. When $q(n) \le 13$ ($1 \le k \le 5$), the bound $m < 13$ restricts $m$ to $\{2, 3, 4, 5, 7, 8, 9, 11\}$. Explicit evaluation across the $23$ pairs $(k, m)$ with $1 \le k \le 5$ and $m < p_{k+1}$---listed in full in Table~\ref{tab:j1-23}---shows that $\sigmastar(n_0)/n_0 + \sigmasf(n_0)/n_0 \ge 2$ in every case, with equality if and only if $(k, m) = (1, 2)$ (i.e., $n_0 = 2 \cdot 2 = 4$) or $(k, m) = (2, 4)$ (i.e., $n_0 = 4 \cdot 6 = 24$).
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Exact evaluation of all $23$ reduced admissible pairs $(k, m)$ with $j = \omega(m) = 1$ and $q(n_0) = p_{k+1} \le 13$ ($1 \le k \le 5$, $m = r^a < q$). Equality $(\sigmastar + \sigmasf)/n_0 = 2$ occurs exclusively at the two boldfaced entries.}\label{tab:j1-23}
+\begin{tabular}{@{}rrrrrrl@{}}
+\toprule
+$k$ & $q = p_{k+1}$ & $m = r^a$ & $n_0 = m \cdot p_k\#$ & $\sigmastar(n_0)/n_0$ & $\sigmasf(n_0)/n_0$ & $(\sigmastar + \sigmasf)/n_0$ \\
+\midrule
+$\mathbf{1}$ & $\mathbf{3}$ & $\mathbf{2}$ & $\mathbf{4}$ & $5/4$ & $3/4$ & $\mathbf{2}$ \textbf{(eq.)} \\
+$2$ & $5$ & $2$ & $12$ & $5/3$ & $1$ & $8/3$ \\
+$2$ & $5$ & $3$ & $18$ & $5/3$ & $2/3$ & $7/3$ \\
+$\mathbf{2}$ & $\mathbf{5}$ & $\mathbf{2^2}$ & $\mathbf{24}$ & $3/2$ & $1/2$ & $\mathbf{2}$ \textbf{(eq.)} \\
+$3$ & $7$ & $2$ & $60$ & $2$ & $6/5$ & $16/5$ \\
+$3$ & $7$ & $3$ & $90$ & $2$ & $4/5$ & $14/5$ \\
+$3$ & $7$ & $2^2$ & $120$ & $9/5$ & $3/5$ & $12/5$ \\
+$3$ & $7$ & $5$ & $150$ & $52/25$ & $12/25$ & $64/25$ \\
+$4$ & $11$ & $2$ & $420$ & $16/7$ & $48/35$ & $128/35$ \\
+$4$ & $11$ & $3$ & $630$ & $16/7$ & $32/35$ & $16/5$ \\
+$4$ & $11$ & $2^2$ & $840$ & $72/35$ & $24/35$ & $96/35$ \\
+$4$ & $11$ & $5$ & $1050$ & $416/175$ & $96/175$ & $512/175$ \\
+$4$ & $11$ & $7$ & $1470$ & $120/49$ & $96/245$ & $696/245$ \\
+$4$ & $11$ & $2^3$ & $1680$ & $68/35$ & $12/35$ & $16/7$ \\
+$4$ & $11$ & $3^2$ & $1890$ & $32/15$ & $32/105$ & $256/105$ \\
+$5$ & $13$ & $2$ & $4620$ & $192/77$ & $576/385$ & $1536/385$ \\
+$5$ & $13$ & $3$ & $6930$ & $192/77$ & $384/385$ & $192/55$ \\
+$5$ & $13$ & $2^2$ & $9240$ & $864/385$ & $288/385$ & $1152/385$ \\
+$5$ & $13$ & $5$ & $11550$ & $4992/1925$ & $1152/1925$ & $6144/1925$ \\
+$5$ & $13$ & $7$ & $16170$ & $1440/539$ & $1152/2695$ & $8352/2695$ \\
+$5$ & $13$ & $2^3$ & $18480$ & $816/385$ & $144/385$ & $192/77$ \\
+$5$ & $13$ & $3^2$ & $20790$ & $128/55$ & $128/385$ & $1024/385$ \\
+$5$ & $13$ & $11$ & $25410$ & $11712/4235$ & $1152/4235$ & $12864/4235$ \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 Finally, for $j = 0$, we have $m = 1$, $n_0 = p_k\#$, and $\sigmastar(n_0)/n_0 = \sigmasf(n_0)/n_0 = P_k$. At $k = 0$ ($n_0 = 1$), both ratios equal $P_0 = 1$, giving $1 + 1 = 2$. At $k \ge 1$, $P_k \ge P_1 = 3/2$, so $2P_k \ge 3 > 2$; moreover, for $q(n) \ge 17$ ($k \ge 6$), $P_k \ge P_6 = 2304/715 > 2$, so $\sigmastar(n_0)/n_0 > 2$ already holds.
 
@@ -440,7 +478,7 @@ Let $n \ge 1$ satisfy $m(n) < q(n)$, and write $n = R \cdot n_0$ with $n_0 = m(n
 \]
 proving Theorem~\ref{thm:main}. Immediately, if $\mathrm{A401714}(n) = 1$, then $m(n) < q(n)$, so Theorem~\ref{thm:main} implies $\sigmastar(n) + \sigmasf(n) \ge 2n$, i.e., $\mathrm{A401715}(n) = 1$; similarly, every $n \in \mathrm{A363082}$ is non-squarefree and satisfies $n < q(n)\rad(n) \iff m(n) < q(n)$, so Theorem~\ref{thm:main} places $n \in \mathrm{A389216}$ and gives $\mathrm{A325977}(n) \ge 0$.
 
-\emph{Theorem~\ref{thm:equality}:} If $n \in \{1, 4, 24\}$, Table~\ref{tab:exceptional} shows $\sigmastar(n) + \sigmasf(n) = 2n$ and $m(n) \in \{1, 2, 4\} < \{2, 3, 5\} = q(n)$. Conversely, if $\sigmastar(n) + \sigmasf(n) = 2n$ with $m(n) < q(n)$, then Lemma~\ref{lem:reduction} forces $R = 1$ (otherwise both inequalities in part~(3) are strict, giving $(\sigmastar(n)+\sigmasf(n))/n > 2$), so $n = n_0$, and the exact case classification forces $(k, m) \in \{(0, 1), (1, 2), (2, 4)\}$, i.e., $n \in \{1, 4, 24\}$. Table~\ref{tab:exceptional} lists all $15$ reduced integers with $\sigmastar(n_0) \le 2n_0$ (the $12$ strictly unitary-deficient cases plus the three unitary perfect numbers $6, 60, 90$ among reduced numbers).
+\emph{Theorem~\ref{thm:equality}:} If $n \in \{1, 4, 24\}$, Table~\ref{tab:exceptional} shows $\sigmastar(n) + \sigmasf(n) = 2n$ and $m(n) \in \{1, 2, 4\} < \{2, 3, 5\} = q(n)$. Conversely, if $\sigmastar(n) + \sigmasf(n) = 2n$ with $m(n) < q(n)$, then Lemma~\ref{lem:reduction} forces $R = 1$ (otherwise both inequalities in part~(3) are strict, giving $(\sigmastar(n)+\sigmasf(n))/n > 2$), so $n = n_0$, and the exact case classification (Tables~\ref{tab:j1-23} and~\ref{tab:exceptional}) forces $(k, m) \in \{(0, 1), (1, 2), (2, 4)\}$, i.e., $n \in \{1, 4, 24\}$. Table~\ref{tab:exceptional} lists all $15$ reduced integers with $\sigmastar(n_0) \le 2n_0$ (the $12$ strictly unitary-deficient cases plus the three unitary perfect numbers $6, 60, 90$ among reduced numbers).
 \end{proof}
 
 \section{Formal Verification in Lean 4}\label{sec:lean}
@@ -467,7 +505,15 @@ The Lean project builds cleanly with \code{lake build} ($6621$ jobs, exit code~$
 
 Although $m(n) < q(n)$ is a strong primorial divisibility hypothesis---forcing all prime factors below $q(n)$ to appear in $n$ while bounding the remaining multiplicities $m(n)$ below $q(n)$---Theorem~\ref{thm:main} fails to capture all integers satisfying $\sigmastar(n) + \sigmasf(n) \ge 2n$. As noted in the introduction, the first discrepancy between $\mathrm{A401714}$ and $\mathrm{A401715}$ occurs at $n = 240$, followed by $n = 270, 280, 294$, where $\sigmastar(n) + \sigmasf(n) \ge 2n$ holds despite $m(n) \ge q(n)$.
 
-From a structural viewpoint, Theorem~\ref{thm:unitary} explains \emph{why} Karttunen's conjecture holds asymptotically with room to spare: once $q(n) \ge 17$, unitary divisors alone guarantee $\sigmastar(n) > 2n$, and $\sigmasf(n)$ is strictly needed only to rescue the $12$ reduced exceptions with $q(n) \le 13$ (plus $6$, $60$, and $90$ if strict inequality $> 2n$ were asked). Determining the natural density of the positive integers satisfying $\sigmastar(n) + \sigmasf(n) \ge 2n$ (i.e., where $\mathrm{A401715}(n) = 1$) or characterizing the full set of unitary-deficient solutions in $\mathrm{A389216}$ remains an appealing direction for further study.
+From a structural viewpoint, Theorem~\ref{thm:unitary} explains \emph{why} Karttunen's conjecture holds asymptotically with room to spare: once $q(n) \ge 17$, unitary divisors alone guarantee $\sigmastar(n) > 2n$, and $\sigmasf(n)$ is strictly needed only to rescue the $12$ strictly unitary-deficient reduced exceptions with $q(n) \le 13$, namely
+\[
+  n_0 \in \{1, 2, 4, 12, 18, 24, 120, 180, 1260, 1680, 2100, 27720\}
+\]
+(listed explicitly in Table~\ref{tab:exceptional}, alongside the three reduced unitary perfect numbers $6$, $60$, and $90$ if strict inequality $> 2n$ were asked). Determining the natural density of the positive integers satisfying $\sigmastar(n) + \sigmasf(n) \ge 2n$ (i.e., where $\mathrm{A401715}(n) = 1$) or characterizing the full set of unitary-deficient solutions in $\mathrm{A389216}$ remains an appealing direction for further study.
+
+\section*{AI Assistance Disclosure}
+
+During the preparation of this work, AI-based assistance (the Gemini/Antigravity language-model assistant) was used to support mathematical exploration, proof-strategy development, formalization in Lean~4 and Mathlib, and LaTeX/manuscript editing, based on prompts, drafts, and verification criteria supplied by the author. The author independently verified every proof, calculation, and Lean~4 formalization artifact and assumes sole responsibility for the scientific content and accuracy of the paper.
 
 \begin{thebibliography}{99}
 

@@ -10,6 +10,9 @@ paper/*.fdb_latexmk
 paper/*.fls
 paper/*.synctex.gz
 
+# C.Q.D. double-blind submission workspace (kept local while under review)
+submissao_cqd/
+
 # OS files
 .DS_Store
 Thumbs.db
