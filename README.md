@@ -22,29 +22,35 @@ This repository contains a completely elementary proof — using only finite rat
 
 ### Main Results
 
-1. **Theorem 1 (Karttunen's Inequality & OEIS Conjectures):** For every positive integer $n$, if $n / \mathrm{rad}(n) < q(n)$, then
+#### Theorem 1 (Karttunen's Inequality & OEIS Conjectures)
 
-   $$
-   \sigma^*(n) + \sigma_{\mathrm{sf}}(n) \ge 2n.
-   $$
+For every positive integer $n$, if $n / \mathrm{rad}(n) < q(n)$, then
 
-   As immediate corollaries:
-   - $\mathrm{A401714}(n) \le \mathrm{A401715}(n)$ for all $n \ge 1$ (first differing at $n = 240$, where $m(240) = 8 > 7 = q(240)$ while $\sigma^*(240) + \sigma_{\mathrm{sf}}(240) = 480 = 2 \cdot 240$),
-   - $\mathrm{A363082} \subseteq \mathrm{A389216}$, and $\mathrm{A325977}(\mathrm{A363082}(n)) \ge 0$ for all $n \ge 1$.
+```math
+\sigma^*(n) + \sigma_{\mathrm{sf}}(n) \ge 2n.
+```
 
-2. **Theorem 2 (Exact Equality Classification):** Under $m(n) < q(n)$,
+As immediate corollaries:
+- $\mathrm{A401714}(n) \le \mathrm{A401715}(n)$ for all $n \ge 1$ (first differing at $n = 240$, where $m(240) = 8 > 7 = q(240)$ while $\sigma^*(240) + \sigma_{\mathrm{sf}}(240) = 480 = 2 \cdot 240$),
+- $\mathrm{A363082} \subseteq \mathrm{A389216}$, and $\mathrm{A325977}(\mathrm{A363082}(n)) \ge 0$ for all $n \ge 1$.
 
-   $$
-   \sigma^*(n) + \sigma_{\mathrm{sf}}(n) = 2n \iff n \in \{1, 4, 24\}.
-   $$
+#### Theorem 2 (Exact Equality Classification)
 
-3. **Theorem 3 (Sharp Unitary Abundance Threshold):** Under $m(n) < q(n)$, if $q(n) \ge 17$, then unitary divisors alone force strict abundance:
+Under $m(n) < q(n)$,
 
-   $$
-   \sigma^*(n) > 2n.
-   $$
+```math
+\sigma^*(n) + \sigma_{\mathrm{sf}}(n) = 2n \iff n \in \{1, 4, 24\}.
+```
 
-   This threshold is sharp: at $q(n) = 13$, $n = 12 \cdot 11\# = 27720 = 2^3 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11$ satisfies $m(27720) = 12 < 13 = q(27720)$ with $\sigma^*(27720) / 27720 = 144 / 77 < 2$.
+#### Theorem 3 (Sharp Unitary Abundance Threshold)
+
+Under $m(n) < q(n)$, if $q(n) \ge 17$, then unitary divisors alone force strict abundance:
+
+```math
+\sigma^*(n) > 2n.
+```
+
+This threshold is sharp: at $q(n) = 13$, $n = 12 \cdot 2310 = 27720 = 2^3 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11$ (where $2310 = 2 \cdot 3 \cdot 5 \cdot 7 \cdot 11$) satisfies $m(27720) = 12 < 13 = q(27720)$ with $\sigma^*(27720) / 27720 = 144 / 77 < 2$.
 
 ---
 
