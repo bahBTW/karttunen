@@ -1,0 +1,15 @@
+# Lean 4 / Lake build cache and dependencies
+lean_proof/.lake/
+
+# LaTeX intermediate build files (keep paper/karttunen_oeis_a401714.pdf tracked)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.synctex.gz
+
+# OS files
+.DS_Store
+Thumbs.db
