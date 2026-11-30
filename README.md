@@ -12,27 +12,38 @@
 
 For a positive integer $n$, let:
 
-- $\operatorname{rad}(n)$ ([OEIS A007947](https://oeis.org/A007947)) be the squarefree kernel (radical) of $n$,
-- $m(n) = n / \operatorname{rad}(n)$ ([OEIS A003557](https://oeis.org/A003557)),
+- $\mathrm{rad}(n)$ ([OEIS A007947](https://oeis.org/A007947)) be the squarefree kernel (radical) of $n$,
+- $m(n) = n / \mathrm{rad}(n)$ ([OEIS A003557](https://oeis.org/A003557)),
 - $q(n)$ ([OEIS A053669](https://oeis.org/A053669)) be the least prime not dividing $n$,
 - $\sigma^*(n)$ ([OEIS A034448](https://oeis.org/A034448)) be the sum of unitary divisors of $n$,
 - $\sigma_{\mathrm{sf}}(n)$ ([OEIS A048250](https://oeis.org/A048250)) be the sum of squarefree divisors of $n$.
 
-This repository contains a completely elementary proof---using only finite rational arithmetic, with no logarithms, infinite series, or analytic prime bounds---together with a machine-checked **Lean 4** (`v4.37.0-rc1`) and **Mathlib4** formalization of Antti Karttunen's conjectures ([OEIS A401714](https://oeis.org/A401714), [A401715](https://oeis.org/A401715), [A363082](https://oeis.org/A363082), [A389216](https://oeis.org/A389216), and [A325977](https://oeis.org/A325977)), as well as two sharper structural results:
+This repository contains a completely elementary proof — using only finite rational arithmetic, with no logarithms, infinite series, or analytic prime bounds — together with a machine-checked **Lean 4** (`v4.37.0-rc1`) and **Mathlib4** formalization of Antti Karttunen's conjectures ([OEIS A401714](https://oeis.org/A401714), [A401715](https://oeis.org/A401715), [A363082](https://oeis.org/A363082), [A389216](https://oeis.org/A389216), and [A325977](https://oeis.org/A325977)), as well as two sharper structural results:
 
 ### Main Results
 
-1. **Theorem 1 (Karttunen's Inequality & OEIS Conjectures):** For every positive integer $n$, if $n / \operatorname{rad}(n) < q(n)$, then
-   $$\sigma^*(n) + \sigma_{\mathrm{sf}}(n) \ge 2n.$$
+1. **Theorem 1 (Karttunen's Inequality & OEIS Conjectures):** For every positive integer $n$, if $n / \mathrm{rad}(n) < q(n)$, then
+
+   $$
+   \sigma^*(n) + \sigma_{\mathrm{sf}}(n) \ge 2n.
+   $$
+
    As immediate corollaries:
    - $\mathrm{A401714}(n) \le \mathrm{A401715}(n)$ for all $n \ge 1$ (first differing at $n = 240$, where $m(240) = 8 > 7 = q(240)$ while $\sigma^*(240) + \sigma_{\mathrm{sf}}(240) = 480 = 2 \cdot 240$),
    - $\mathrm{A363082} \subseteq \mathrm{A389216}$, and $\mathrm{A325977}(\mathrm{A363082}(n)) \ge 0$ for all $n \ge 1$.
 
 2. **Theorem 2 (Exact Equality Classification):** Under $m(n) < q(n)$,
-   $$\sigma^*(n) + \sigma_{\mathrm{sf}}(n) = 2n \iff n \in \{1, 4, 24\}.$$
+
+   $$
+   \sigma^*(n) + \sigma_{\mathrm{sf}}(n) = 2n \iff n \in \{1, 4, 24\}.
+   $$
 
 3. **Theorem 3 (Sharp Unitary Abundance Threshold):** Under $m(n) < q(n)$, if $q(n) \ge 17$, then unitary divisors alone force strict abundance:
-   $$\sigma^*(n) > 2n.$$
+
+   $$
+   \sigma^*(n) > 2n.
+   $$
+
    This threshold is sharp: at $q(n) = 13$, $n = 12 \cdot 11\# = 27720 = 2^3 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11$ satisfies $m(27720) = 12 < 13 = q(27720)$ with $\sigma^*(27720) / 27720 = 144 / 77 < 2$.
 
 ---
